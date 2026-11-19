@@ -89,22 +89,39 @@ const projects = [
       "Evaluated sensor performance and identified hardware and software optimization opportunities, with a focus on A/D conversion rate and signal quality."
   },
   {
-    number: "02",
-    category: "DATA ANALYTICS · PERSONAL PROJECT",
-    title: "F1 Tire Strategy Analytics",
-    subtitle: "Exploring tire degradation and pit strategy",
-    description:
-      "Built a Python and SQL pipeline using FastF1 race data from 2022 to 2025 to explore tire degradation and race strategy across Formula 1 events.",
-    contribution:
-      "Developed the data pipeline and analyzed tire performance across races, including a circuit-specific exploration of Monza.",
-    stack: ["Python", "SQL", "FastF1", "Data analysis"],
-    outcome:
-      "Used race data to investigate tire performance patterns and how they relate to strategic decisions.",
-    link: "https://github.com/srshendye/f1-strategy-analytics",
-    linkLabel: "View project on GitHub"
-  },
+  number: "02",
+  category: "DATA ANALYTICS · PERSONAL PROJECT",
+  title: "F1 Tire Strategy Analytics",
+  subtitle: "Race strategy analysis and simulation",
+  description:
+    "Developed a data analytics tool to investigate tire degradation, fuel effects, and pit stop strategy across Formula 1 circuits. Built a Python-based strategy simulator that evaluates one-stop and two-stop strategies by testing compound combinations and stint lengths against circuit-specific performance parameters. Uses historical race data to estimate race times, compare strategy outcomes, and identify the fastest predicted approach.",
+  technologies: [
+    "Python",
+    "Pandas",
+    "SQLite",
+    "Data Analysis",
+    "Strategy Simulation",
+  ],
+},
+{
+  number: "03",
+  category: "FULL-STACK DEVELOPMENT · PERSONAL PROJECT",
+  title: "Daymark",
+  subtitle: "Personal Dashboard",
+  description:
+    "A personal dashboard combining productivity tools with live financial and weather data. Built interactive market visualizations, a customizable stock watchlist, and a persistent workspace for managing tasks and notes. Integrated external APIs to bring real-time information into a clean, unified interface.",
+  technologies: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Alpha Vantage API",
+    "Open-Meteo API",
+  ],
+  link: "https://daymark-today.vercel.app/",
+},
   {
-    number: "03",
+    number: "04",
     category: "BUSINESS INTELLIGENCE · PETRONAS",
     title: "Company-wide Power BI Reporting",
     subtitle: "Bringing critical business metrics into view",
@@ -117,7 +134,7 @@ const projects = [
       "Created real-time digital signage for critical business metrics across all three offices and supported maintainable reporting processes."
   },
   {
-    number: "04",
+    number: "05",
     category: "SOFTWARE ENGINEERING · SEEQUENT EVO",
     title: "Seequent Evo Viewer",
     subtitle: "Building a clearer way to explore geoscience data",
@@ -125,7 +142,7 @@ const projects = [
       "Worked primarily on the Evo Viewer, a web-based environment for viewing and working with geoscience data.",
     contribution:
       "Contributed front-end improvements in React and TypeScript, resolved 50+ bugs and performance issues, and supported onboarding and peer code reviews.",
-    stack: ["React", "TypeScript", "CesiumJS", "3D data visualization"],
+    stack: ["React", "TypeScript", "CesiumJS", "3D data visualization", "iTwins"],
     outcome:
       "Helped improve the quality and usability of the Evo Viewer through ongoing product development.",
     link: "https://www.seequent.com/products-solutions/seequent-evo/",
@@ -171,7 +188,7 @@ function App() {
               <div className="hero-side">
                 <span className="eyebrow">BASED IN</span>
                 <span className="location"><MapPin size={14} /> Calgary, Canada</span>
-                <span className="relocation-note">Open to relocation</span>
+                <span className="relocation-note">Open to relocation, anywhere in Canada or the USA</span>
                 <a className="text-link" href="#about">A little about me <ArrowDownRight size={16} /></a>
               </div>
             </div>

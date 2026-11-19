@@ -12,3 +12,4 @@ A responsive React + TypeScript portfolio built with Vite.
 ## Build
 
 Run `npm run build`. Vite outputs the production site to `dist/`.
+
