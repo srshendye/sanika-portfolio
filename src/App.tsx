@@ -262,7 +262,7 @@ function App() {
                   <p>{project.description}</p>
                   <div className="contribution"><span className="eyebrow">MY CONTRIBUTION</span>{project.contribution}</div>
                   <div className="contribution"><span className="eyebrow">RESULT / LEARNING</span>{project.outcome}</div>
-                  <div className="tag-row">{project.stack.map(t => <span className="tag" key={t}>{t}</span>)}</div>
+                  <div className="tag-row">{project.stack?.map(t => <span className="tag" key={t}>{t}</span>)}</div>
                   {project.link && <a className="project-link" href={project.link} target="_blank" rel="noreferrer">{project.linkLabel} <ArrowUpRight size={14} /></a>}
                 </div>
               </article>
