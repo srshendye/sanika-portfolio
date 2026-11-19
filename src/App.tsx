@@ -94,8 +94,12 @@ const projects = [
   title: "F1 Tire Strategy Analytics",
   subtitle: "Race strategy analysis and simulation",
   description:
-    "Developed a data analytics tool to investigate tire degradation, fuel effects, and pit stop strategy across Formula 1 circuits. Built a Python-based strategy simulator that evaluates one-stop and two-stop strategies by testing compound combinations and stint lengths against circuit-specific performance parameters. Uses historical race data to estimate race times, compare strategy outcomes, and identify the fastest predicted approach.",
-  technologies: [
+    "Developed a data analytics tool to investigate tire degradation, fuel effects, and pit stop strategy across Formula 1 circuits. Built a Python-based strategy simulator that evaluates one-stop and two-stop strategies by testing compound combinations and stint lengths against circuit-specific performance parameters.",
+  contribution:
+    "Developed the strategy simulation model, using historical race data to estimate tire wear, fuel effects, and pit stop losses. Implemented an optimization process to evaluate compound combinations and stint-length splits across possible race strategies.",
+  result:
+    "Built a simulator that compares estimated race times for one-stop and two-stop strategies, identifying the fastest predicted approach for a given circuit. Applied data-driven modelling to explore how tire performance and pit stop decisions influence race outcomes.",
+  stack: [
     "Python",
     "Pandas",
     "SQLite",
@@ -107,16 +111,19 @@ const projects = [
   number: "03",
   category: "FULL-STACK DEVELOPMENT · PERSONAL PROJECT",
   title: "Daymark",
-  subtitle: "Personal Dashboard",
+  subtitle: "Personal dashboard and productivity workspace",
   description:
-    "A personal dashboard combining productivity tools with live financial and weather data. Built interactive market visualizations, a customizable stock watchlist, and a persistent workspace for managing tasks and notes. Integrated external APIs to bring real-time information into a clean, unified interface.",
-  technologies: [
+    "A personal dashboard combining productivity tools with live financial and weather data. Integrates interactive market visualizations, a customizable stock watchlist, and a persistent workspace for managing tasks and notes.",
+  contribution:
+    "Designed and developed the application using Next.js, React, and TypeScript. Integrated Alpha Vantage and Open-Meteo APIs, implemented dynamic data fetching, and built persistent task, notes, and watchlist functionality.",
+  result:
+    "Created a unified dashboard that brings financial monitoring, weather information, and everyday productivity tools into a single responsive interface.",
+  stack: [
     "Next.js",
     "React",
     "TypeScript",
     "Tailwind CSS",
-    "Alpha Vantage API",
-    "Open-Meteo API",
+    "API Integration",
   ],
   link: "https://daymark-today.vercel.app/",
 },
@@ -255,7 +262,7 @@ function App() {
                 <div className="project-content">
                   <div className="project-meta">
                     <span className="project-category">{project.category}</span>
-                    <span className="project-index">{project.number} / 04</span>
+                    <span className="project-index">{project.number} / 05</span>
                   </div>
                   <h3>{project.title}</h3>
                   <p className="project-subtitle">{project.subtitle}</p>
