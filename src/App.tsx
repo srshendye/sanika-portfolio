@@ -106,6 +106,8 @@ const projects = [
     "Data Analysis",
     "Strategy Simulation",
   ],
+  link: "https://github.com/srshendye/f1-strategy-analytics",
+  linkLabel: "View project on Github"
 },
 {
   number: "03",
@@ -126,6 +128,7 @@ const projects = [
     "API Integration",
   ],
   link: "https://daymark-today.vercel.app/",
+  linkLabel: "View Daymark"
 },
   {
     number: "04",
