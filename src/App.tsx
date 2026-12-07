@@ -74,9 +74,53 @@ const experience = [
   }
 ];
 
+
 const projects = [
   {
     number: "01",
+    category: "RISK ANALYTICS · PERSONAL PROJECT",
+    title: "Portfolio Value-at-Risk Model",
+    subtitle: "Measuring portfolio risk through statistical modelling",
+    description:
+      "Built a Python-based risk model to estimate potential portfolio losses using three approaches: Historical Simulation, Parametric (Variance-Covariance), and Monte Carlo simulation. Applied the models to a diversified CAD-denominated portfolio of equity, bond, and gold ETFs to practice modeling.",
+    contribution:
+      "Developed the data pipeline, calculated daily portfolio returns, implemented VaR and Expected Shortfall estimates at 95% and 99% confidence levels, and built rolling risk calculations using a 500-trading-day window.",
+    outcome:
+      "Compared model estimates through visualizations and backtesting using the Kupiec Proportion of Failures test. Explored how different modelling assumptions affect estimated portfolio risk and the frequency of observed losses exceeding VaR.",
+    stack: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Statistical Modelling",
+      "Risk Analytics"
+    ],
+    link: "https://github.com/srshendye/var-risk-model",
+    linkLabel: "View project on GitHub"
+  },
+  {
+    number: "02",
+    category: "DATA ANALYTICS · PERSONAL PROJECT",
+    title: "F1 Tire Strategy Analytics",
+    subtitle: "Race strategy analysis and simulation",
+    description:
+      "Developed a data analytics tool to investigate tire degradation, fuel effects, and pit stop strategy across Formula 1 circuits. Built a Python-based strategy simulator that evaluates one-stop and two-stop strategies by testing compound combinations and stint lengths against circuit-specific performance parameters.",
+    contribution:
+      "Developed the strategy simulation model, using historical race data to estimate tire wear, fuel effects, and pit stop losses. Implemented an optimization process to evaluate compound combinations and stint-length splits across possible race strategies.",
+    outcome:
+      "Built a simulator that compares estimated race times for one-stop and two-stop strategies, identifying the fastest predicted approach for a given circuit. Applied data-driven modelling to explore how tire performance and pit stop decisions influence race outcomes.",
+    stack: [
+      "Python",
+      "Pandas",
+      "SQLite",
+      "Data Analysis",
+      "Strategy Simulation"
+    ],
+    link: "https://github.com/srshendye/f1-strategy-analytics",
+    linkLabel: "View project on GitHub"
+  },
+  {
+    number: "03",
     category: "CAPSTONE · DATA ANALYTICS",
     title: "WVSS-II Sensor Data Acquisition",
     subtitle: "Evaluating signal quality and acquisition performance",
@@ -84,81 +128,38 @@ const projects = [
       "A capstone project with FTG Aerospace focused on a Python-based data acquisition pipeline on a Raspberry Pi platform, interfacing with a spectroscopic humidity sensor.",
     contribution:
       "Data Analytics Lead: pipeline development, acquisition testing, signal analysis, statistical modelling, and simulation testing.",
-    stack: ["Python", "Raspberry Pi", "Data acquisition", "Signal analysis"],
     outcome:
-      "Evaluated sensor performance and identified hardware and software optimization opportunities, with a focus on A/D conversion rate and signal quality."
+      "Evaluated sensor performance and identified hardware and software optimization opportunities, with a focus on A/D conversion rate and signal quality.",
+    stack: [
+      "Python",
+      "Raspberry Pi",
+      "Data Acquisition",
+      "Signal Analysis"
+    ]
   },
-  {
-  number: "02",
-  category: "DATA ANALYTICS · PERSONAL PROJECT",
-  title: "F1 Tire Strategy Analytics",
-  subtitle: "Race strategy analysis and simulation",
-  description:
-    "Developed a data analytics tool to investigate tire degradation, fuel effects, and pit stop strategy across Formula 1 circuits. Built a Python-based strategy simulator that evaluates one-stop and two-stop strategies by testing compound combinations and stint lengths against circuit-specific performance parameters.",
-  contribution:
-    "Developed the strategy simulation model, using historical race data to estimate tire wear, fuel effects, and pit stop losses. Implemented an optimization process to evaluate compound combinations and stint-length splits across possible race strategies.",
-  result:
-    "Built a simulator that compares estimated race times for one-stop and two-stop strategies, identifying the fastest predicted approach for a given circuit. Applied data-driven modelling to explore how tire performance and pit stop decisions influence race outcomes.",
-  stack: [
-    "Python",
-    "Pandas",
-    "SQLite",
-    "Data Analysis",
-    "Strategy Simulation",
-  ],
-  link: "https://github.com/srshendye/f1-strategy-analytics",
-  linkLabel: "View project on Github"
-},
-{
-  number: "03",
-  category: "FULL-STACK DEVELOPMENT · PERSONAL PROJECT",
-  title: "Daymark",
-  subtitle: "Personal dashboard and productivity workspace",
-  description:
-    "A personal dashboard combining productivity tools with live financial and weather data. Integrates interactive market visualizations, a customizable stock watchlist, and a persistent workspace for managing tasks and notes.",
-  contribution:
-    "Designed and developed the application using Next.js, React, and TypeScript. Integrated Alpha Vantage and Open-Meteo APIs, implemented dynamic data fetching, and built persistent task, notes, and watchlist functionality.",
-  result:
-    "Created a unified dashboard that brings financial monitoring, weather information, and everyday productivity tools into a single responsive interface.",
-  stack: [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "Tailwind CSS",
-    "API Integration",
-  ],
-  link: "https://daymark-today.vercel.app/",
-  linkLabel: "View Daymark"
-},
   {
     number: "04",
-    category: "BUSINESS INTELLIGENCE · PETRONAS",
-    title: "Company-wide Power BI Reporting",
-    subtitle: "Bringing critical business metrics into view",
+    category: "FULL-STACK DEVELOPMENT · PERSONAL PROJECT",
+    title: "Daymark",
+    subtitle: "Personal dashboard and productivity workspace",
     description:
-      "A COO-sponsored reporting initiative to improve access to operational metrics across PETRONAS Canada's three Canadian offices.",
+      "A personal dashboard combining productivity tools with live financial and weather data. Integrates interactive market visualizations, a customizable stock watchlist, and a persistent workspace for managing tasks and notes.",
     contribution:
-      "Led cross-functional requirements gathering, developed proposals, and presented recommendations to executive leadership.",
-    stack: ["Power BI", "DAX", "Stakeholder engagement", "Reporting"],
+      "Designed and developed the application using Next.js, React, and TypeScript. Integrated Alpha Vantage and Open-Meteo APIs, implemented dynamic data fetching, and built persistent task, notes, and watchlist functionality.",
     outcome:
-      "Created real-time digital signage for critical business metrics across all three offices and supported maintainable reporting processes."
-  },
-  {
-    number: "05",
-    category: "SOFTWARE ENGINEERING · SEEQUENT EVO",
-    title: "Seequent Evo Viewer",
-    subtitle: "Building a clearer way to explore geoscience data",
-    description:
-      "Worked primarily on the Evo Viewer, a web-based environment for viewing and working with geoscience data.",
-    contribution:
-      "Contributed front-end improvements in React and TypeScript, resolved 50+ bugs and performance issues, and supported onboarding and peer code reviews.",
-    stack: ["React", "TypeScript", "CesiumJS", "3D data visualization", "iTwins"],
-    outcome:
-      "Helped improve the quality and usability of the Evo Viewer through ongoing product development.",
-    link: "https://www.seequent.com/products-solutions/seequent-evo/",
-    linkLabel: "Explore Seequent Evo"
+      "Created a unified dashboard that brings financial monitoring, weather information, and everyday productivity tools into a single responsive interface.",
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "API Integration"
+    ],
+    link: "https://daymark-today.vercel.app/",
+    linkLabel: "View Daymark"
   }
 ];
+
 
 const skills = [
   { label: "Business & analysis", items: ["Problem structuring", "Requirements gathering", "Stakeholder communication", "Process improvement", "Project coordination", "Risk assessment"] },
@@ -193,7 +194,7 @@ function App() {
             <h1>Software, data,<br />and the <em>decisions</em><br /> behind them.</h1>
             <div className="hero-bottom">
               <p className="hero-intro">
-                I'm Sanika Shendye, an emerging professional interested in the intersection of technology, business, and analytical problem-solving.
+                I'm Sanika Shendye, a new graduate, interested in the intersection of technology, business, and analytical problem-solving.
               </p>
               <div className="hero-side">
                 <span className="eyebrow">BASED IN</span>
@@ -215,7 +216,7 @@ function App() {
             <div className="intro-copy">
               <p className="large-copy">My interests sit where software, data, and business decisions meet, particularly in risk management and using analysis to understand and quantify uncertainty.</p>
               <p>My background combines software engineering and business, with experience in software development, data analytics, visualization, and cross-functional projects. I'm interested in using technology and analysis to help solve practical business problems.</p>
-              <p>I'm especially interested in how organizations identify and assess risk, quantify potential impacts, and use that insight to make better-informed decisions. I enjoy moving between the details and the bigger picture, asking good questions, and working with people to move an idea forward.</p>
+              <p>I'm especially interested in how organizations identify and assess risk, quantify potential impacts, and use that insight to make better-informed decisions.</p>
               <a className="text-link" href="#experience">Explore my experience <ArrowDownRight size={16} /></a>
             </div>
           </div>
@@ -265,7 +266,7 @@ function App() {
                 <div className="project-content">
                   <div className="project-meta">
                     <span className="project-category">{project.category}</span>
-                    <span className="project-index">{project.number} / 05</span>
+                    <span className="project-index">{project.number} / 04</span>
                   </div>
                   <h3>{project.title}</h3>
                   <p className="project-subtitle">{project.subtitle}</p>
